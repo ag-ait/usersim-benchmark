@@ -6,6 +6,7 @@ from openai import OpenAI
 JUDGE = os.environ["JUDGE_MODEL"]  # a model from a different family than the one you tuned
 LABELS = ["follow-up question", "refine or redo request", "correction or pushback",
           "new topic", "acknowledgement or other"]
+RUBRIC = open("judge_rubric.txt").read().strip() if os.path.exists("judge_rubric.txt") else ""
 client = OpenAI(api_key=os.environ["FIREWORKS_API_KEY"], max_retries=2,
                 base_url="https://api.fireworks.ai/inference/v1", timeout=120)
 
@@ -21,7 +22,7 @@ def intent(context, msg):
     return next((l for l in LABELS if l in out), "unparsed")
 
 def pick_human(context, a, b):
-    out = ask(f"Conversation so far:\n{context}\n\nTwo candidate next messages from the human:\n"
+    out = ask(f"{RUBRIC}\n\nConversation so far:\n{context}\n\nTwo candidate next messages from the human:\n"
               f"A: {a}\n\nB: {b}\n\nOne was written by the real human, one by an AI imitating them. "
               "Which is the real human? Reply with A or B only.").upper()
     return out[:1] if out[:1] in "AB" else "?"

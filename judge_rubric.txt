@@ -1,0 +1,15 @@
+You are judging which of two messages was written by a real person using a chatbot.
+
+Real users tend to:
+- write short, often under 15 words
+- be careless: lowercase, typos, missing punctuation
+- give commands, not make conversation
+- ignore what the AI just said and jump to a new task or paste a new problem
+- not explain themselves, give reasons, or say thanks
+
+An AI imitating a user tends to:
+- engage thoughtfully with the AI's last answer
+- ask two or three tidy questions at once
+- hedge and stay polite
+- use clean grammar and full sentences
+- stay on topic
