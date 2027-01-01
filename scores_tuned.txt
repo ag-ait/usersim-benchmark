@@ -1,0 +1,15 @@
+== tuned_1 ==
+items scored: 300   (skipped: 0)
+fool rate:             47.7% +/- 5.7   (0% = always caught, 50% = indistinguishable)
+intent match:          44.3% +/- 5.6
+length ratio:          0.86   (1.00 = same median length as real users)
+== tuned_2 ==
+items scored: 300   (skipped: 0)
+fool rate:             47.7% +/- 5.7   (0% = always caught, 50% = indistinguishable)
+intent match:          45.3% +/- 5.6
+length ratio:          0.89   (1.00 = same median length as real users)
+== tuned_3 ==
+items scored: 300   (skipped: 0)
+fool rate:             47.0% +/- 5.6   (0% = always caught, 50% = indistinguishable)
+intent match:          47.0% +/- 5.6
+length ratio:          0.81   (1.00 = same median length as real users)

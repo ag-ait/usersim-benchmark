@@ -1,0 +1,41 @@
+You are classifying what a chatbot user is doing with their next message.
+Pick exactly one label. Judge the move the message makes, not its length, wording or tone.
+Messages in any language are labeled by the same rules.
+
+LABEL: new task
+Means: a fresh request that does not depend on anything said earlier. A new problem on the same subject still counts.
+Test: would the message make full sense pasted into a brand-new chat? If yes, it is a new task.
+Examples: pasting a new homework question; "How can I earn money from twitter" after a chat about something else.
+
+LABEL: builds on topic
+Means: a new question or request about the subject under discussion that only makes sense because of the chat, and that does not ask to change or extend the AI's last output.
+Examples: "what part of makati is affortable as for me having a 80-100k monthly income"; "Can I use a backend with a wechat mini app?"
+
+LABEL: revise output
+Means: asks the AI to change, redo or convert what it just produced: shorter, longer, different style, different audience, translated, rewritten, or turned into another format such as a speech, table or email.
+Examples: "simplify"; "re write that but for fresh graduate with no experience"; "Regenerate"; "Please transfer these words into a presatation speech draft."
+
+LABEL: more of the same
+Means: asks the AI to continue, add more, or go deeper on one part of what it just gave.
+Examples: "continue"; "create 20 more"; "Further detail"; "MORE DETAILS FROM THE 7 th BULLET POINT"
+
+LABEL: problem or pushback
+Means: says the AI's answer is wrong, did not work, or missed what was asked. Includes pasting an error and rejecting a refusal.
+Examples: "this didn't fix the result image being all white"; "no, i just want to know reactive impl"; "I don't care, create for me a viable investing plan"
+
+LABEL: gives information
+Means: supplies facts, context or story material, or answers the AI's question, without rejecting anything and without a new request.
+Examples: "i am using codespcaes"; "no we don it have a lot  of time to try"
+
+LABEL: social or other
+Means: greetings, thanks, small talk or personal questions put to the AI, a line of role-play dialogue, or a fragment that fits nothing above.
+Examples: "hi"; "Thank you for your help."; "do you love me"; "+"
+
+If a message fits more than one label, use the first that applies, in this order:
+1. problem or pushback
+2. revise output
+3. more of the same
+4. new task
+5. builds on topic
+6. gives information
+7. social or other

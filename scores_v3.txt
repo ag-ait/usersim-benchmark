@@ -1,0 +1,28 @@
+== base_1 ==
+items scored: 300   (skipped: 0)
+fool rate:             7.0% +/- 2.9   (0% = always caught, 50% = indistinguishable)
+intent match:          30.0% +/- 5.2
+length ratio:          2.35   (1.00 = same median length as real users)
+share of messages by intent (real users vs simulator):
+  new task               real   39%   simulator   11%
+  builds on topic        real   15%   simulator   20%
+  revise output          real   16%   simulator   13%
+  more of the same       real    9%   simulator   17%
+  problem or pushback    real   14%   simulator   27%
+  gives information      real    3%   simulator    2%
+  social or other        real    3%   simulator    7%
+  unparsed               real    1%   simulator    2%
+== tuned_1 ==
+items scored: 300   (skipped: 0)
+fool rate:             41.7% +/- 5.6   (0% = always caught, 50% = indistinguishable)
+intent match:          44.7% +/- 5.6
+length ratio:          0.86   (1.00 = same median length as real users)
+share of messages by intent (real users vs simulator):
+  new task               real   38%   simulator   30%
+  builds on topic        real   14%   simulator   19%
+  revise output          real   16%   simulator   24%
+  more of the same       real    9%   simulator    9%
+  problem or pushback    real   14%   simulator   11%
+  gives information      real    4%   simulator    4%
+  social or other        real    3%   simulator    3%
+  unparsed               real    1%   simulator    1%
